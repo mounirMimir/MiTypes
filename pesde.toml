@@ -1,0 +1,13 @@
+name = "mimir/mitypes"
+version = "0.1.0"
+license = "MIT"
+includes = ["pesde.toml", "README.md", "LICENSE", "src/**/*"]
+
+[target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
+
+
+[indices]
+default = "https://github.com/pesde-pkg/index"
