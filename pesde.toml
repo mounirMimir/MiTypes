@@ -1,5 +1,8 @@
 name = "mimir/mitypes"
-version = "0.1.0"
+version = "0.1.0-alpha.1"
+description = "Type-level utilities for Luau: Partial, Required, ReadOnly, FlattenTable, Clean and more"
+authors = ["Mimir"]
+repository = "https://github.com/mounirMimir/MiTypes"
 license = "MIT"
 includes = ["pesde.toml", "README.md", "LICENSE", "src/**/*"]
 
